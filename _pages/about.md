@@ -25,7 +25,8 @@ redirect_from:
       </div>
     </div>
     <div class="sk-bio">
-      <p class="sk-lead">I study how US military hegemony shapes puzzling phenomena in global financial markets.</p>
+      <p class="sk-lead">I study how geopolitical power shapes global financial markets.</p>
+      <p class="sk-overview">I study how US military hegemony shapes puzzling phenomena in global financial markets.</p>
       <div class="sk-columns">
         <div>
           <h2>Research interests</h2>
@@ -71,11 +72,6 @@ redirect_from:
           <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2022</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
         </ul>
         <details><summary>Summary</summary><p>I study how U.S. security guarantees allow allies to redirect defense spending toward investment and social transfers, while supporting global demand for safe dollar assets.</p></details>
-      </article>
-      <article>
-        <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5580571">US Multinational Production and the Global Financial Cycle</a></h3>
-        <p>Revise and resubmit, <em>American Economic Journal: Macroeconomics</em></p>
-        <details><summary>Summary</summary><p>Shocks to large U.S. firms spread through their foreign affiliates. I examine how these links help explain why stock, bond, and currency markets move together across countries.</p></details>
       </article>
       <article>
         <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990">The Security Dividend: US Military Power, Dollar Dominance and Global Stability</a></h3>
@@ -127,6 +123,7 @@ html[data-theme="dark"] #sk-home {
 #sk-home .sk-email {display:block; width:fit-content; margin:12px auto 0; font-size:15px; color:var(--sk-text)}
 #sk-home .sk-links {display:flex; justify-content:center; flex-wrap:wrap; gap:6px 17px; margin:9px 0 0; font-size:15px; font-weight:600}
 #sk-home .sk-lead {font-size:clamp(26px,2.28vw,33px); letter-spacing:-.45px; line-height:1.25}
+#sk-home .sk-overview {font-size:18px; line-height:1.58; margin-top:13px; text-wrap:pretty}
 #sk-home .sk-columns {
   margin-top:27px; padding-top:23px; border-top:1px solid var(--sk-rule);
   display:grid; grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);
@@ -165,6 +162,7 @@ html[data-theme="dark"] #sk-home {
   #sk-home .sk-intro, #sk-home .sk-papers {grid-template-columns:248px minmax(0,1fr); gap:33px}
   #sk-home .sk-columns {grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr)}
   #sk-home {font-size:16px}
+  #sk-home .sk-overview {font-size:17px}
   #sk-home h2 {font-size:23px}
   #sk-home .sk-links {gap:5px 12px; font-size:14px}
 }
