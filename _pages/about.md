@@ -25,8 +25,7 @@ redirect_from:
       </div>
     </div>
     <div class="sk-bio">
-      <p class="sk-lead">I study how geopolitical power shapes global financial markets.</p>
-      <p class="sk-overview">My research examines how U.S. security guarantees affect the dollar’s role as a safe haven and how U.S. multinationals transmit economic shocks across borders.</p>
+      <p class="sk-lead">I study how US military hegemony shapes puzzling phenomena in global financial markets.</p>
       <div class="sk-columns">
         <div>
           <h2>Research interests</h2>
@@ -57,11 +56,20 @@ redirect_from:
       <article>
         <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4027068">Pax-Americana: US Military Power and Global Financial Cycles</a></h3>
         <p>Revise and resubmit, <em>Journal of Political Economy</em></p>
+        <ul class="sk-awards" aria-label="Awards">
+          <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2023</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
+          <li><span><abbr title="Financial Management Association">FMA</abbr> <time>2023</time></span> <span>Best Paper in Investments</span></li>
+          <li><span><abbr title="Asian Meeting of the Econometric Society">AMES</abbr> <time>2023</time></span> <span>Young Scholars’ Fund Award for Outstanding Research</span></li>
+        </ul>
         <details><summary>Summary</summary><p>Why does U.S. fiscal policy move asset prices abroad? I examine how changes in U.S. defense commitments affect allied governments’ budgets, the value of dollar collateral, and global risk premia.</p></details>
       </article>
       <article>
         <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5633090">Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege</a></h3>
-        <p>European Finance Association, Engelbert-Dockner Memorial Prize, 2023</p>
+        <p>Reject and resubmit, <em>Review of Economic Studies</em></p>
+        <ul class="sk-awards" aria-label="Awards">
+          <li><span><abbr title="European Finance Association">EFA</abbr> <time>2023</time></span> <span>Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</span></li>
+          <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2022</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
+        </ul>
         <details><summary>Summary</summary><p>I study how U.S. security guarantees allow allies to redirect defense spending toward investment and social transfers, while supporting global demand for safe dollar assets.</p></details>
       </article>
       <article>
@@ -71,7 +79,9 @@ redirect_from:
       </article>
       <article>
         <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990">The Security Dividend: US Military Power, Dollar Dominance and Global Stability</a></h3>
-        <p>American Finance Association, Future of Finance Award, 2027</p>
+        <ul class="sk-awards" aria-label="Awards">
+          <li><span><abbr title="American Finance Association">AFA</abbr> <time>2027</time></span> <span><a href="https://afajof.org/news/future-of-finance-award-winners/">Future of Finance Award</a>, inaugural recipient</span></li>
+        </ul>
         <details><summary>Summary</summary><p>I study how the United States benefits from providing security to its allies through the demand for dollar assets, and what happens to financial stability when those commitments weaken.</p></details>
       </article>
     </div>
@@ -117,7 +127,6 @@ html[data-theme="dark"] #sk-home {
 #sk-home .sk-email {display:block; width:fit-content; margin:12px auto 0; font-size:15px; color:var(--sk-text)}
 #sk-home .sk-links {display:flex; justify-content:center; flex-wrap:wrap; gap:6px 17px; margin:9px 0 0; font-size:15px; font-weight:600}
 #sk-home .sk-lead {font-size:clamp(26px,2.28vw,33px); letter-spacing:-.45px; line-height:1.25}
-#sk-home .sk-overview {font-size:18px; line-height:1.58; margin-top:13px; text-wrap:pretty}
 #sk-home .sk-columns {
   margin-top:27px; padding-top:23px; border-top:1px solid var(--sk-rule);
   display:grid; grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);
@@ -139,13 +148,23 @@ html[data-theme="dark"] #sk-home {
 #sk-home .sk-papers article + article {border-top:1px solid var(--sk-rule); padding-top:21px; margin-top:20px}
 #sk-home h3 {font-size:22px; line-height:1.3; text-wrap:pretty}
 #sk-home .sk-papers article > p {font-size:16px; margin-top:6px; color:var(--sk-muted)}
+#sk-home .sk-awards {margin-top:10px; font-size:15px; line-height:1.45}
+#sk-home .sk-awards li {display:grid; grid-template-columns:94px 1fr; gap:10px; margin-top:5px}
+#sk-home .sk-awards li > span:first-child {
+  display:flex; justify-content:space-between; align-items:baseline;
+  font-variant-numeric:tabular-nums; color:var(--sk-muted);
+}
+#sk-home .sk-awards abbr {
+  font-size:13px; font-weight:600; letter-spacing:.03em;
+  text-decoration:none; border:0; color:var(--sk-accent); cursor:help;
+}
+#sk-home .sk-awards time {font-size:14px}
 #sk-home summary {color:var(--sk-accent); cursor:pointer; margin:7px 0 0; font-size:15px; font-weight:500; width:fit-content; line-height:1.65; display:list-item}
 #sk-home details p {font-size:16px; line-height:1.6; padding:7px 0 3px}
 @media (max-width:1050px) {
   #sk-home .sk-intro, #sk-home .sk-papers {grid-template-columns:248px minmax(0,1fr); gap:33px}
   #sk-home .sk-columns {grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr)}
   #sk-home {font-size:16px}
-  #sk-home .sk-overview {font-size:17px}
   #sk-home h2 {font-size:23px}
   #sk-home .sk-links {gap:5px 12px; font-size:14px}
 }
@@ -158,6 +177,8 @@ html[data-theme="dark"] #sk-home {
   #sk-home .sk-papers h2 {text-align:left; margin-bottom:21px}
 }
 @media (max-width:600px) {
+  #sk-home .sk-awards li {grid-template-columns:1fr; gap:0; margin-top:8px}
+  #sk-home .sk-awards li > span:first-child {justify-content:flex-start; gap:8px}
   #sk-home {padding:24px 22px 30px}
   #sk-home .sk-columns {display:block; margin-top:22px}
   #sk-home .sk-columns > div + div {margin-top:22px}
