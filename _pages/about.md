@@ -54,30 +54,57 @@ redirect_from:
     <h2 id="sk-selected">Selected working papers</h2>
     <div>
       <article>
-        <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990">The Security Dividend: US Military Power, Dollar Dominance and Global Stability</a></h3>
+        <div class="sk-reader">
+          <details id="abstract-5611990">
+            <summary><h3><span class="sk-paper-title">The Security Dividend: US Military Power, Dollar Dominance and Global Stability</span><span class="sk-toggle">Abstract</span></h3></summary>
+            <div class="sk-abstract">
+              <p>This paper develops a unified theory linking U.S. military power, fiscal capacity, and global macro-financial dynamics. Central to the model is the U.S. security umbrella—the system of military guarantees extended to allied nations. These security benefits allow partner countries to reallocate resources away from military spending, enhancing local fiscal space and consequently smoothing local macro-financial cycles.</p>
+              <p>At the same time, this security provision underwrites the safety and liquidity of dollar assets, generating a security-based convenience yield that expands U.S. fiscal capacity and sustains the dollar’s reserve-currency role. The resulting insurance mechanism therefore constitutes a mutually beneficial global equilibrium.</p>
+              <p>When the fixed political or resource costs of engagement exceed the liquidity rents associated with dollar safety, this unipolar equilibrium collapses. U.S. retrenchment leads to higher risk premia, a sharp rise in the dollar convenience yield, and greater global volatility. Beyond this threshold, the international system fragments into regional blocs, producing a multipolar world characterized by elevated volatility, wider spreads, and weaker global growth. In this framework, maintaining U.S. military hegemony supports macro-financial stability for both the United States and its allies.</p>
+            </div>
+          </details>
+          <a class="sk-ssrn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990" target="_blank" rel="noopener noreferrer" aria-label="Open The Security Dividend: US Military Power, Dollar Dominance and Global Stability on SSRN in a new tab">SSRN <span aria-hidden="true">↗&#xfe0e;</span></a>
+        </div>
         <ul class="sk-awards" aria-label="Awards">
           <li><span><abbr title="American Finance Association">AFA</abbr> <time>2027</time></span> <span><a href="https://afajof.org/news/future-of-finance-award-winners/">Future of Finance Award</a>, inaugural recipient</span></li>
         </ul>
-        <details><summary>Summary</summary><p>I study how the United States benefits from providing security to its allies through the demand for dollar assets, and what happens to financial stability when those commitments weaken.</p></details>
       </article>
       <article>
-        <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4027068">Pax-Americana: US Military Power and Global Financial Cycles</a></h3>
+        <div class="sk-reader">
+          <details id="abstract-4027068">
+            <summary><h3><span class="sk-paper-title">Pax-Americana: US Military Power and Global Financial Cycles</span><span class="sk-toggle">Abstract</span></h3></summary>
+            <div class="sk-abstract">
+              <p>The U.S. fiscal condition is the single most important fiscal determinant of any risky asset price, anywhere around the world. Even for their own risky asset markets, foreign fiscal conditions play a limited role in price determination once the U.S. fiscal condition is appropriately controlled for. To explain these results, I emphasise the special US role as the global military hegemon.</p>
+              <p>In the model, the U.S provides fiscal insurance by extending security guarantees to allied countries, partially pro- viding for their defense needs. When the credibility of these security guarantees is enhanced, the fiscal space of allied countries expands, resulting in greater accumulation of government debt and consequently higher foreign sovereign default risk. At the same time, the collateral value of dollar safe assets is enhanced, appreciating the dollar exchange rate.</p>
+              <p>Both forces enable the model to match, both qualitatively and quantitatively, the unique link between U.S. fiscal expansions and global risky asset prices. The model can also rationalise financial market responses around i) the liberation day tariffs of 2025 and ii) the COVID-19 crisis of 2020, two episodes that present a natural challenge for the standard monetary view of the global financial cycle. The results therefore reveal that the global financial cycle rests not only on U.S. monetary dominance, but also on the deeper fiscal and geopolitical foundations of the US military hegemony or Pax Americana.</p>
+            </div>
+          </details>
+          <a class="sk-ssrn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4027068" target="_blank" rel="noopener noreferrer" aria-label="Open Pax-Americana: US Military Power and Global Financial Cycles on SSRN in a new tab">SSRN <span aria-hidden="true">↗&#xfe0e;</span></a>
+        </div>
         <p>Revise and resubmit, <em>Journal of Political Economy</em></p>
         <ul class="sk-awards" aria-label="Awards">
           <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2023</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
           <li><span><abbr title="Financial Management Association">FMA</abbr> <time>2023</time></span> <span>Best Paper in Investments</span></li>
           <li><span><abbr title="Asian Meeting of the Econometric Society">AMES</abbr> <time>2023</time></span> <span>Young Scholars’ Fund Award for Outstanding Research</span></li>
         </ul>
-        <details><summary>Summary</summary><p>Why does U.S. fiscal policy move asset prices abroad? I examine how changes in U.S. defense commitments affect allied governments’ budgets, the value of dollar collateral, and global risk premia.</p></details>
       </article>
       <article>
-        <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5633090">Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege</a></h3>
+        <div class="sk-reader">
+          <details id="abstract-5633090">
+            <summary><h3><span class="sk-paper-title">Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege</span><span class="sk-toggle">Abstract</span></h3></summary>
+            <div class="sk-abstract">
+              <p>I develop a general-equilibrium model that links the persistent global imbalances of the modern financial system to U.S. military hegemony. By lowering geopolitical risk and strengthening contract enforcement, the U.S. security umbrella allows allies to reallocate spending from defense toward social transfers and investment, reducing fiscal cyclicality, inequality, and global risk premia—especially during global stress.</p>
+              <p>The same enforcement network underwrites the safety and liquidity of dollar assets, generating a security-based convenience yield that expands U.S. fiscal capacity and sustains the dollar’s reserve-currency role.</p>
+              <p>In equilibrium, the United States runs persistent trade deficits and negative net foreign assets, while global stress episodes appreciate the dollar, depress risky-asset prices, and raise U.S. global wealth shares. The model interprets the exorbitant privilege as an equilibrium rent on global security provision and shows that U.S. retrenchment would erode dollar safety and amplify global macro-financial volatility.</p>
+            </div>
+          </details>
+          <a class="sk-ssrn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5633090" target="_blank" rel="noopener noreferrer" aria-label="Open Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege on SSRN in a new tab">SSRN <span aria-hidden="true">↗&#xfe0e;</span></a>
+        </div>
         <p>Reject and resubmit, <em>Review of Economic Studies</em></p>
         <ul class="sk-awards" aria-label="Awards">
           <li><span><abbr title="European Finance Association">EFA</abbr> <time>2023</time></span> <span>Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</span></li>
           <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2022</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
         </ul>
-        <details><summary>Summary</summary><p>I study how U.S. security guarantees allow allies to redirect defense spending toward investment and social transfers, while supporting global demand for safe dollar assets.</p></details>
       </article>
     </div>
   </section>
@@ -100,7 +127,7 @@ html[data-theme="dark"] #sk-home {
   margin:0; padding:0; border:none; line-height:inherit; font-size:inherit;
 }
 #sk-home a, #sk-home a:visited {color:var(--sk-accent); text-decoration:none}
-#sk-home a:hover, #sk-home summary:hover {text-decoration:underline; text-underline-offset:4px}
+#sk-home a:hover, #sk-home summary:hover .sk-paper-title {text-decoration:underline; text-underline-offset:4px}
 #sk-home :focus-visible {outline:2px solid var(--sk-accent); outline-offset:4px}
 #sk-home .sk-intro, #sk-home .sk-papers {
   display:grid; grid-template-columns:minmax(270px,28%) minmax(0,1fr);
@@ -154,8 +181,43 @@ html[data-theme="dark"] #sk-home {
   text-decoration:none; border:0; color:var(--sk-accent); cursor:help;
 }
 #sk-home .sk-awards time {font-size:14px}
-#sk-home summary {color:var(--sk-accent); cursor:pointer; margin:7px 0 0; font-size:15px; font-weight:500; width:fit-content; line-height:1.65; display:list-item}
-#sk-home details p {font-size:16px; line-height:1.6; padding:7px 0 3px}
+#sk-home .sk-reader {position:relative}
+#sk-home .sk-reader details {margin:0; padding:0}
+#sk-home .sk-reader summary {
+  cursor:pointer; display:block; list-style:none; padding-right:90px; margin:0;
+}
+#sk-home .sk-reader summary::-webkit-details-marker {display:none}
+#sk-home .sk-reader summary::marker {content:""}
+#sk-home .sk-reader summary h3 {
+  display:flex; align-items:baseline; justify-content:space-between; gap:18px;
+  color:var(--sk-accent);
+}
+#sk-home .sk-paper-title {text-wrap:pretty; min-width:0}
+#sk-home .sk-toggle, #sk-home .sk-ssrn {
+  font:500 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  white-space:nowrap; color:var(--sk-accent);
+}
+#sk-home .sk-toggle {display:inline-flex; align-items:center; gap:8px}
+#sk-home .sk-toggle::after {
+  content:""; width:7px; height:7px; border-right:1.5px solid currentColor;
+  border-bottom:1.5px solid currentColor; transform:translateY(-2px) rotate(45deg);
+}
+#sk-home details[open] .sk-toggle::after {transform:translateY(2px) rotate(225deg)}
+#sk-home .sk-ssrn {
+  position:absolute; top:3px; right:0; padding-left:12px; border-left:1px solid var(--sk-rule);
+}
+#sk-home .sk-ssrn span {font:inherit}
+#sk-home .sk-abstract {
+  margin:15px 0 16px; padding:0 0 0 18px; border-left:2px solid var(--sk-rule);
+  font-size:16px; line-height:1.65; color:var(--sk-text);
+}
+#sk-home .sk-abstract p + p {margin-top:.78em}
+@media (max-width:1050px) {
+  #sk-home .sk-reader summary {padding-right:78px}
+  #sk-home .sk-reader summary h3 {display:block}
+  #sk-home .sk-toggle {display:flex; width:fit-content; margin-top:6px; min-height:25px}
+  #sk-home .sk-abstract {padding-left:13px}
+}
 @media (max-width:1050px) {
   #sk-home .sk-intro, #sk-home .sk-papers {grid-template-columns:248px minmax(0,1fr); gap:33px}
   #sk-home .sk-columns {grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr)}
