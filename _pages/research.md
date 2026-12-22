@@ -6,7 +6,10 @@ author_profile: false
 excerpt: "Working papers by Sun Yong Kim on US military power, multinational production, political sovereignty, and immigration policy."
 
 # Edit the papers below. To add a paper, copy a title, SSRN number and abstract.
-# Status, journal, awards and figure are optional. Keep the indentation as shown.
+# Status, journal, awards, presentations and figure are optional.
+# Copy a presentations block under the paper's ssrn line. Put newer years first.
+# The optional presentation_preview appears only while the list is closed.
+# Papers without presentations show no control. Keep the indentation as shown.
 topics:
 
   - name: "Pax-Americana"
@@ -14,6 +17,14 @@ topics:
 
       - title: "The Security Dividend: US Military Power, Dollar Dominance and Global Stability"
         ssrn: "5611990"
+        presentation_preview: "AFA 2027 · Midwest Macro 2026"
+        presentations:
+          - year: "2027"
+            venues:
+              - "American Finance Association (AFA), Future of Finance Special Session (January 5)"
+          - year: "2026"
+            venues:
+              - "Midwest Macro Meetings"
         awards:
           - short: "AFA"
             organization: "American Finance Association"
@@ -32,6 +43,38 @@ topics:
 
       - title: "Pax-Americana: US Military Power and Global Financial Cycles"
         ssrn: "4027068"
+        presentation_preview: "EFA · MFA · WFA · FIRS and more"
+        presentations:
+          - year: "2024"
+            venues:
+              - "European Finance Association (EFA)"
+              - "Midwest Finance Association (MFA)"
+              - "Texas A&M Young Finance Scholars Consortium"
+          - year: "2023"
+            venues:
+              - "Western Finance Association (WFA)"
+              - "Financial Intermediation Research Society (FIRS)"
+              - "Econometric Society Meetings (Asia and Australasia)"
+              - "European Economic Association (EEA)"
+              - "Financial Management Association (FMA)"
+              - "Money, Macro and Finance Society"
+          - year: "2022"
+            venues:
+              - "SFS Cavalcade Asia-Pacific"
+              - "Midwest Macro Meetings (Fall)"
+              - "Australasian Finance and Banking Conference"
+              - "Southern Finance Association (SFA)"
+              - "World Finance Conference"
+        doctoral:
+          - year: "2023"
+            venues:
+              - "USC Marshall Finance PhD Conference"
+              - "Johns Hopkins Carey Finance Conference, PhD Poster Session (invited)"
+          - year: "2022"
+            venues:
+              - "WashU Economics Graduate Student Conference"
+              - "BFI Macro-Finance Research Program Summer Session for Young Scholars"
+              - "LBS Trans-Atlantic Doctoral Conference"
         status: "Revise and resubmit"
         journal: "Journal of Political Economy"
         awards:
@@ -58,6 +101,33 @@ topics:
 
       - title: "Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege"
         ssrn: "5633090"
+        presentation_preview: "EFA · MFA · CEPR · SED and more"
+        presentations:
+          - year: "2023"
+            venues:
+              - "European Finance Association (EFA)"
+              - "Midwest Finance Association (MFA)"
+              - "CEPR International Finance and Macroeconomics Meeting (invited)"
+              - "Society for Economic Dynamics (SED)"
+              - "Econometric Society Meetings (Asia and Europe)"
+              - "UNSW Asset Pricing Workshop"
+          - year: "2022"
+            venues:
+              - "Western Finance Association (WFA)"
+              - "Financial Intermediation Research Society (FIRS)"
+              - "Financial Management Association (FMA)"
+              - "Money, Macro and Finance Society"
+              - "Southwestern Finance Association (SWFA)"
+              - "Midwest Economics Association"
+        doctoral:
+          - year: "2023"
+            venues:
+              - "LBS Trans-Atlantic Doctoral Conference"
+              - "WashU Economics Graduate Student Conference"
+          - year: "2022"
+            venues:
+              - "American Finance Association (AFA), PhD Poster Session"
+              - "19th Macro-Finance Society Workshop, PhD Poster Session"
         status: "Reject and resubmit"
         journal: "Review of Economic Studies"
         awards:
@@ -80,6 +150,12 @@ topics:
 
       - title: "US Military Hegemony and the Global Price of Risk"
         ssrn: "6195798"
+        presentation_preview: "FIRS 2026 · Midwest Macro 2026"
+        presentations:
+          - year: "2026"
+            venues:
+              - "Financial Intermediation Research Society (FIRS)"
+              - "Midwest Macro Meetings"
         figure: "/assets/militaryfiscalplot.png"
         abstract:
           - >-
@@ -118,6 +194,12 @@ topics:
 
       - title: "US Multinational Production and the Exchange Rate Factor Structure"
         ssrn: "5561880"
+        presentation_preview: "FMA 2026 · SFA 2026"
+        presentations:
+          - year: "2026"
+            venues:
+              - "Financial Management Association (FMA)"
+              - "Southern Finance Association (SFA)"
         figure: "/assets/MNCvsCurrency.png"
         abstract:
           - >-
@@ -130,6 +212,11 @@ topics:
 
       - title: "Sovereignty as a Priced Asset: Brexit and the UK's Fiscal Capacity"
         ssrn: "5708962"
+        presentation_preview: "SFA 2026"
+        presentations:
+          - year: "2026"
+            venues:
+              - "Southern Finance Association (SFA)"
         figure: "/assets/brexit_counterfactuals.png"
         abstract:
           - >-
@@ -204,6 +291,31 @@ topics:
           {% endfor %}
         </ul>
         {% endif %}
+        {% if paper.presentations and paper.presentations.size > 0 %}
+        <details class="sk-talks" id="presentations-{{ paper.ssrn }}">
+          <summary aria-label="Presentations for {{ paper.title | escape }}">
+            <span class="sk-disclosure">Presentations</span>
+            {% if paper.presentation_preview %}<span class="sk-highlights">{{ paper.presentation_preview | escape }}</span>{% endif %}
+          </summary>
+          <div class="sk-history">
+            {% assign groups = "presentations,doctoral" | split: "," %}
+            {% for group in groups %}
+            {% assign meetings = paper[group] %}
+            {% if meetings and meetings.size > 0 %}
+            {% if group == "doctoral" %}<h4>Doctoral conferences and workshops</h4>{% elsif paper.doctoral %}<h4>Conferences and workshops</h4>{% endif %}
+            <ul class="sk-years" aria-label="{% if group == 'doctoral' %}Doctoral conferences and workshops{% else %}Conferences and workshops{% endif %}">
+              {% for row in meetings %}
+              <li>
+                <time datetime="{{ row.year | escape }}">{{ row.year | escape }}</time>
+                <span>{% for venue in row.venues %}{% unless forloop.first %}<span class="sk-sep" aria-hidden="true"> · </span>{% endunless %}<span class="sk-venue">{{ venue | escape }}</span>{% endfor %}</span>
+              </li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+            {% endfor %}
+          </div>
+        </details>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
@@ -257,11 +369,11 @@ html[data-theme="dark"] #sk-research {
   font:500 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 }
 #sk-research .sk-toggle {display:inline-flex; align-items:center; gap:8px}
-#sk-research .sk-toggle::after {
+#sk-research :is(.sk-toggle,.sk-disclosure)::after {
   content:""; width:7px; height:7px; border-right:1.5px solid currentColor;
   border-bottom:1.5px solid currentColor; transform:translateY(-2px) rotate(45deg);
 }
-#sk-research details[open] .sk-toggle::after {transform:translateY(2px) rotate(225deg)}
+#sk-research details[open] > summary :is(.sk-toggle,.sk-disclosure)::after {transform:translateY(2px) rotate(225deg)}
 #sk-research .sk-ssrn {position:absolute; right:0; top:3px; padding-left:12px; border-left:1px solid var(--sk-rule)}
 #sk-research a svg {display:inline-block; vertical-align:-1px; margin-left:1px}
 #sk-research .sk-abstract {
@@ -282,6 +394,30 @@ html[data-theme="dark"] #sk-research {
   text-decoration:none; border:0; color:var(--sk-accent); cursor:help;
 }
 #sk-research .sk-awards time {font-size:14px}
+#sk-research .sk-talks {margin-top:8px}
+#sk-research .sk-talks summary {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 18px;
+  width:fit-content; max-width:100%; padding:3px 0;
+  color:var(--sk-accent); font:500 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+#sk-research .sk-disclosure {display:inline-flex; gap:9px; align-items:center}
+#sk-research .sk-talks summary:hover .sk-disclosure {text-decoration:underline; text-underline-offset:4px}
+#sk-research .sk-highlights {color:var(--sk-muted); font-size:14px; font-weight:400}
+#sk-research .sk-talks[open] .sk-highlights {display:none}
+#sk-research .sk-history {
+  border-left:2px solid var(--sk-rule); margin:9px 0 3px;
+  padding:0 0 0 18px; font-size:15px; line-height:1.55;
+}
+#sk-research .sk-history h4 {
+  font:600 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--sk-ink); margin:0 0 7px; padding:0; border:0;
+}
+#sk-research .sk-history ul+h4 {margin-top:15px}
+#sk-research .sk-years {list-style:none}
+#sk-research .sk-years li {display:grid; grid-template-columns:42px 1fr; gap:11px}
+#sk-research .sk-years li+li {margin-top:7px}
+#sk-research .sk-years time {color:var(--sk-accent); font-weight:600; font-variant-numeric:tabular-nums}
+#sk-research .sk-sep {color:var(--sk-muted); padding:0 2px}
 @media (min-width:1001px) and (min-height:440px) {
   #sk-research h2 {position:sticky; top:90px; align-self:start}
 }
@@ -297,7 +433,13 @@ html[data-theme="dark"] #sk-research {
   #sk-research summary {padding-right:74px}
   #sk-research .sk-toggle {display:flex; width:fit-content; margin-top:5px; min-height:26px}
   #sk-research .sk-ssrn {top:0; padding:2px 0 2px 8px}
-  #sk-research .sk-abstract {padding-left:12px; margin-top:10px}
+  #sk-research :is(.sk-abstract,.sk-history) {padding-left:12px; margin-top:10px}
+  #sk-research .sk-talks summary {gap:0 13px; padding:5px 0}
+  #sk-research .sk-years li {display:block}
+  #sk-research .sk-years time {display:block; margin-bottom:3px}
+  #sk-research .sk-venue {display:block; margin-top:4px; padding-left:12px; text-indent:-12px}
+  #sk-research .sk-venue::before {content:"·"; display:inline-block; width:12px; text-indent:0; color:var(--sk-muted)}
+  #sk-research .sk-sep {display:none}
   #sk-research .sk-figure {margin-left:14px}
   #sk-research article + article {margin-top:15px; padding-top:16px}
   #sk-research .sk-awards li {grid-template-columns:1fr; gap:0; margin-top:8px}
