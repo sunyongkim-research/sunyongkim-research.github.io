@@ -2,7 +2,7 @@
 layout: default
 permalink: /
 title: "About Me"
-excerpt: "Sun Yong Kim is an Assistant Professor of Finance and Business Economics at Fordham University’s Gabelli School of Business. His research focuses on international macro-finance, political economy, and asset pricing."
+excerpt: "Sun Yong Kim is an Assistant Professor of Finance and Business Economics at Fordham University’s Gabelli School of Business. His research focuses on international macroeconomics, political economy, and asset pricing theory."
 author_profile: false
 redirect_from:
   - /about/
@@ -30,9 +30,9 @@ redirect_from:
         <div>
           <h2>Research interests</h2>
           <ul class="sk-fields">
-            <li>International macro-finance</li>
+            <li>International Macroeconomics</li>
             <li>Political economy</li>
-            <li>Asset pricing</li>
+            <li>Asset Pricing Theory</li>
             <li>Fiscal policy</li>
           </ul>
           <h2>Teaching</h2>
@@ -66,7 +66,10 @@ redirect_from:
           <a class="sk-ssrn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990" target="_blank" rel="noopener noreferrer" aria-label="Open The Security Dividend: US Military Power, Dollar Dominance and Global Stability on SSRN in a new tab">SSRN <span aria-hidden="true">↗&#xfe0e;</span></a>
         </div>
         <ul class="sk-awards" aria-label="Awards">
-          <li><span><abbr title="American Finance Association">AFA</abbr> <time>2027</time></span> <span><a href="https://afajof.org/news/future-of-finance-award-winners/">Future of Finance Award</a>, inaugural recipient</span></li>
+          <li>
+            <time>2027</time>
+            <span><span class="sk-conference">American Finance Association</span><a href="https://afajof.org/news/future-of-finance-award-winners/">Future of Finance Award</a>, inaugural recipient</span>
+          </li>
         </ul>
       </article>
       <article>
@@ -83,9 +86,18 @@ redirect_from:
         </div>
         <p>Revise and resubmit, <em>Journal of Political Economy</em></p>
         <ul class="sk-awards" aria-label="Awards">
-          <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2023</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
-          <li><span><abbr title="Financial Management Association">FMA</abbr> <time>2023</time></span> <span>Best Paper in Investments</span></li>
-          <li><span><abbr title="Asian Meeting of the Econometric Society">AMES</abbr> <time>2023</time></span> <span>Young Scholars’ Fund Award for Outstanding Research</span></li>
+          <li>
+            <time>2023</time>
+            <span><span class="sk-conference">Western Finance Association</span>Brattle Group PhD Candidate Award for Outstanding Research</span>
+          </li>
+          <li>
+            <time>2023</time>
+            <span><span class="sk-conference">Financial Management Association</span>Best Paper in Investments</span>
+          </li>
+          <li>
+            <time>2023</time>
+            <span><span class="sk-conference">Asian Meeting of the Econometric Society</span>Young Scholars’ Fund Award for Outstanding Research</span>
+          </li>
         </ul>
       </article>
       <article>
@@ -102,8 +114,14 @@ redirect_from:
         </div>
         <p>Reject and resubmit, <em>Review of Economic Studies</em></p>
         <ul class="sk-awards" aria-label="Awards">
-          <li><span><abbr title="European Finance Association">EFA</abbr> <time>2023</time></span> <span>Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</span></li>
-          <li><span><abbr title="Western Finance Association">WFA</abbr> <time>2022</time></span> <span>Brattle Group PhD Candidate Award for Outstanding Research</span></li>
+          <li>
+            <time>2023</time>
+            <span><span class="sk-conference">European Finance Association</span>Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</span>
+          </li>
+          <li>
+            <time>2022</time>
+            <span><span class="sk-conference">Western Finance Association</span>Brattle Group PhD Candidate Award for Outstanding Research</span>
+          </li>
         </ul>
       </article>
     </div>
@@ -171,16 +189,13 @@ html[data-theme="dark"] #sk-home {
 #sk-home h3 {font-size:22px; line-height:1.3; text-wrap:pretty}
 #sk-home .sk-papers article > p {font-size:16px; margin-top:6px; color:var(--sk-muted)}
 #sk-home .sk-awards {margin-top:10px; font-size:15px; line-height:1.45}
-#sk-home .sk-awards li {display:grid; grid-template-columns:94px 1fr; gap:10px; margin-top:5px}
-#sk-home .sk-awards li > span:first-child {
-  display:flex; justify-content:space-between; align-items:baseline;
-  font-variant-numeric:tabular-nums; color:var(--sk-muted);
+#sk-home .sk-awards li {
+  display:grid; grid-template-columns:4ch minmax(0,1fr); gap:13px;
+  align-items:baseline; font-variant-numeric:tabular-nums;
 }
-#sk-home .sk-awards abbr {
-  font-size:13px; font-weight:600; letter-spacing:.03em;
-  text-decoration:none; border:0; color:var(--sk-accent); cursor:help;
-}
-#sk-home .sk-awards time {font-size:14px}
+#sk-home .sk-awards li + li {margin-top:10px}
+#sk-home .sk-awards time {font-size:14px; color:var(--sk-muted)}
+#sk-home .sk-conference {display:block; color:var(--sk-accent); font-weight:600; text-wrap:pretty}
 #sk-home .sk-reader {position:relative}
 #sk-home .sk-reader details {margin:0; padding:0}
 #sk-home .sk-reader summary {
@@ -234,8 +249,7 @@ html[data-theme="dark"] #sk-home {
   #sk-home .sk-papers h2 {text-align:left; margin-bottom:21px}
 }
 @media (max-width:600px) {
-  #sk-home .sk-awards li {grid-template-columns:1fr; gap:0; margin-top:8px}
-  #sk-home .sk-awards li > span:first-child {justify-content:flex-start; gap:8px}
+  #sk-home .sk-awards li {gap:10px}
   #sk-home {padding:24px 22px 30px}
   #sk-home .sk-columns {display:block; margin-top:22px}
   #sk-home .sk-columns > div + div {margin-top:22px}
