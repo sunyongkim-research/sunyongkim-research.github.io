@@ -65,10 +65,11 @@ redirect_from:
           </details>
           <a class="sk-ssrn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5611990" target="_blank" rel="noopener noreferrer" aria-label="Open The Security Dividend: US Military Power, Dollar Dominance and Global Stability on SSRN in a new tab">SSRN <span aria-hidden="true">↗&#xfe0e;</span></a>
         </div>
+        <!-- Let the browser handle external page and text fragments before the theme tries to scroll locally. -->
         <ul class="sk-awards" aria-label="Awards">
           <li>
             <time>2027</time>
-            <span><span class="sk-conference">American Finance Association</span><a href="https://afajof.org/news/future-of-finance-award-winners/">Future of Finance Award</a>, inaugural recipient</span>
+            <span><span class="sk-conference">American Finance Association (AFA)</span><a href="https://afajof.org/news/future-of-finance-award-winners/" target="_blank" rel="noopener noreferrer" title="American Finance Association award announcement" aria-label="Future of Finance Award — American Finance Association award announcement, opens in a new tab">Future of Finance Award</a>, inaugural recipient</span>
           </li>
         </ul>
       </article>
@@ -88,15 +89,15 @@ redirect_from:
         <ul class="sk-awards" aria-label="Awards">
           <li>
             <time>2023</time>
-            <span><span class="sk-conference">Western Finance Association</span>Brattle Group PhD Candidate Award for Outstanding Research</span>
+            <span><span class="sk-conference">Western Finance Association (WFA)</span><a onclick="event.stopImmediatePropagation()" href="https://westernfinance.org/wp-content/uploads/2023_links.pdf#page=13" target="_blank" rel="noopener noreferrer" title="2023 WFA award recipients (PDF, page 13)" aria-label="Brattle Group PhD Candidate Award for Outstanding Research — 2023 WFA award recipients (PDF, page 13), opens in a new tab">Brattle Group PhD Candidate Award for Outstanding Research</a></span>
           </li>
           <li>
             <time>2023</time>
-            <span><span class="sk-conference">Financial Management Association</span>Best Paper in Investments</span>
+            <span><span class="sk-conference">Financial Management Association (FMA)</span><a href="https://www.fma.org/conference-awards#OWAa11473c0-2b1d-b901-9f5a-463ab0607ecd" target="_blank" rel="noopener noreferrer" title="2023 FMA award winners" aria-label="Best Paper in Investments — 2023 FMA award winners, opens in a new tab">Best Paper in Investments</a></span>
           </li>
           <li>
             <time>2023</time>
-            <span><span class="sk-conference">Asian Meeting of the Econometric Society</span>Young Scholars’ Fund Award for Outstanding Research</span>
+            <span><span class="sk-conference">Asian Meeting of the Econometric Society (AMES)</span>Young Scholars’ Fund Award for Outstanding Research</span>
           </li>
         </ul>
       </article>
@@ -116,11 +117,11 @@ redirect_from:
         <ul class="sk-awards" aria-label="Awards">
           <li>
             <time>2023</time>
-            <span><span class="sk-conference">European Finance Association</span>Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</span>
+            <span><span class="sk-conference">European Finance Association (EFA)</span><a onclick="event.stopImmediatePropagation()" href="https://www.efa-finance.org/efa-annual-meeting/awards/#:~:text=Sun%20Yong%20Kim" target="_blank" rel="noopener noreferrer" title="2023 EFA award winners" aria-label="Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers — 2023 EFA award winners, opens in a new tab">Engelbert Dockner Memorial Prize for the Best Paper by Young Researchers</a></span>
           </li>
           <li>
             <time>2022</time>
-            <span><span class="sk-conference">Western Finance Association</span>Brattle Group PhD Candidate Award for Outstanding Research</span>
+            <span><span class="sk-conference">Western Finance Association (WFA)</span><a onclick="event.stopImmediatePropagation()" href="https://westernfinance.org/wp-content/uploads/2022_links.pdf#page=11" target="_blank" rel="noopener noreferrer" title="2022 WFA award recipients (PDF, page 11)" aria-label="Brattle Group PhD Candidate Award for Outstanding Research — 2022 WFA award recipients (PDF, page 11), opens in a new tab">Brattle Group PhD Candidate Award for Outstanding Research</a></span>
           </li>
         </ul>
       </article>
@@ -195,7 +196,8 @@ html[data-theme="dark"] #sk-home {
 }
 #sk-home .sk-awards li + li {margin-top:10px}
 #sk-home .sk-awards time {font-size:14px; color:var(--sk-muted)}
-#sk-home .sk-conference {display:block; color:var(--sk-accent); font-weight:600; text-wrap:pretty}
+#sk-home .sk-conference {display:block; color:var(--sk-ink); font-weight:600; text-wrap:balance}
+#sk-home .sk-awards a {text-underline-offset:3px; text-decoration-thickness:1px}
 #sk-home .sk-reader {position:relative}
 #sk-home .sk-reader details {margin:0; padding:0}
 #sk-home .sk-reader summary {
