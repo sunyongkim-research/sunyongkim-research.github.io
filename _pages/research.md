@@ -3,6 +3,8 @@ layout: default
 title: "Research"
 permalink: /research/
 author_profile: false
+# Set topic_headers to "sidebar" or "banner" to change how the illustrations appear.
+topic_headers: "sidebar"
 excerpt: "Working papers by Sun Yong Kim on US military power, multinational production, political sovereignty, and immigration policy."
 
 # Edit the papers below. To add a paper, copy a title, SSRN number and abstract.
@@ -13,6 +15,7 @@ excerpt: "Working papers by Sun Yong Kim on US military power, multinational pro
 topics:
 
   - name: "Pax-Americana"
+    image: "/assets/research/pax-americana.webp"
     papers:
 
       - title: "The Security Dividend: US Military Power, Dollar Dominance and Global Stability"
@@ -177,6 +180,7 @@ topics:
             I show that a state-contingent tax on dollar borrowing, complemented by capital controls that dampen the pass-through from dollar issuance to funding conditions, can implement the socially optimal currency composition of corporate debt.
 
   - name: "US Multinational Production"
+    image: "/assets/research/us-multinational-production.webp"
     papers:
 
       - title: "US Multinational Production and the Global Financial Cycle"
@@ -208,6 +212,7 @@ topics:
             Countries with a larger US MNC presence face greater global consumption volatility, lower interest rates, and currencies that appreciate in downturns. A structural estimation shows the model quantitatively reproduces the magnitude and cross-sectional pattern of carry-trade premia, implying that US MNCs are a quantitatively important driver of global risk premia.
 
   - name: "Political Sovereignty"
+    image: "/assets/research/political-sovereignty.webp"
     papers:
 
       - title: "Sovereignty as a Priced Asset: Brexit and the UK's Fiscal Capacity"
@@ -238,6 +243,7 @@ topics:
             Calibrated to event data, it reproduces the 2012 OMT and 2020 PEPP compressions and shows that, without PEPP, COVID would have produced persistent fragmentation. ECB credibility therefore operates as a priced fiscal asset: stabilizing the monetary union when fiscal discipline is strong, but amplifying risk when it is weak.
 
   - name: "Immigration Policy"
+    image: "/assets/research/immigration-policy.webp"
     papers:
 
       - title: "Immigration, Growth, and the Asset-Price Nexus"
@@ -253,12 +259,19 @@ topics:
 ---
 
 {% capture external_icon %}<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg>{% endcapture %}
-<div id="sk-research" role="main" markdown="0">
+<div id="sk-research" data-headers="{{ page.topic_headers | default: 'sidebar' | escape }}" role="main" markdown="0">
   <h1>Research</h1>
   {% for topic in page.topics %}
   {% assign topic_id = topic.name | downcase | replace: ' ', '-' %}
   <section aria-labelledby="{{ topic_id | escape }}">
-    <h2 id="{{ topic_id | escape }}">{{ topic.name | escape }}</h2>
+    <div class="sk-topic">
+      <h2 id="{{ topic_id | escape }}"><span class="sk-index" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>{{ topic.name | escape }}</h2>
+      {% if topic.image %}
+      <div class="sk-etching">
+        <img src="{{ site.baseurl }}{{ topic.image | escape }}" alt="" {% if topic_id == "pax-americana" %}width="887" height="887"{% else %}width="1024" height="512"{% endif %} decoding="async"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      </div>
+      {% endif %}
+    </div>
     <div class="sk-list">
       {% for paper in topic.papers %}
       <article aria-labelledby="paper-{{ paper.ssrn }}">
@@ -418,17 +431,94 @@ html[data-theme="dark"] #sk-research {
 #sk-research .sk-years li+li {margin-top:7px}
 #sk-research .sk-years time {color:var(--sk-accent); font-weight:600; font-variant-numeric:tabular-nums}
 #sk-research .sk-sep {color:var(--sk-muted); padding:0 2px}
-@media (min-width:1001px) and (min-height:440px) {
-  #sk-research h2 {position:sticky; top:90px; align-self:start}
+/* Illustrated topic headings. Choose sidebar or banner in the front matter. */
+#sk-research .sk-topic {align-self:start; min-width:0}
+#sk-research .sk-etching {display:block; position:relative; overflow:hidden; background:#001529}
+#sk-research .sk-etching img {
+  display:block; margin:0; width:100%; height:100%; max-width:none;
+  border:0; border-radius:0; box-shadow:none; object-fit:cover;
+}
+#sk-research .sk-index {display:none}
+@media (min-width:1001px) {
+  #sk-research[data-headers="sidebar"] section {
+    grid-template-columns:minmax(242px,26%) minmax(0,1fr);
+    gap:clamp(32px,3.55vw,48px); padding:31px 0 34px;
+  }
+  #sk-research[data-headers="sidebar"] section:last-of-type {padding-bottom:0}
+  #sk-research[data-headers="sidebar"] .sk-etching {aspect-ratio:2; margin-top:15px}
+  #sk-research[data-headers="sidebar"] h2 {font-size:clamp(25px,2.14vw,28px); color:var(--sk-ink); line-height:1.1}
+}
+@media (min-width:1001px) and (min-height:470px) {
+  #sk-research[data-headers="sidebar"] .sk-topic {position:sticky; top:90px}
+}
+#sk-research[data-headers="banner"] section {
+  display:block; border:0; padding:0; margin-top:36px;
+}
+#sk-research[data-headers="banner"] section:first-of-type {margin-top:0}
+#sk-research[data-headers="banner"] .sk-topic {
+  position:relative; background:#00172d; isolation:isolate; overflow:hidden;
+  margin-bottom:24px; display:flex; align-items:center; padding:0 4.2%;
+  min-height:clamp(158px,16.6vw,208px);
+}
+#sk-research[data-headers="banner"] .sk-etching {
+  position:absolute; top:0; right:0; bottom:0; z-index:-1; height:100%; aspect-ratio:2;
+  mask-image:linear-gradient(to right,transparent,#000 22%);
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 22%);
+}
+#sk-research[data-headers="banner"] .sk-topic h2 {
+  font-size:clamp(29px,3.1vw,42px); letter-spacing:-.02em; font-weight:400;
+  line-height:1.08; color:#fff8e9; margin:0; width:64%; text-wrap:balance;
+}
+#sk-research[data-headers="banner"] .sk-index {
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+  color:#d9be8b; letter-spacing:.1em; font:500 15px/1.1 Georgia,"Times New Roman",serif;
+}
+#sk-research[data-headers="banner"] .sk-index::after {content:""; width:52px; border-top:1px solid}
+#sk-research[data-headers="banner"] .sk-list {padding:0 10px}
+@media (max-width:1000px) {
+  #sk-research[data-headers="sidebar"] section {display:block; padding:24px 0}
+  #sk-research[data-headers="sidebar"] .sk-topic {
+    display:flex; align-items:center; justify-content:space-between;
+    margin:0 0 21px; gap:16px;
+  }
+  #sk-research[data-headers="sidebar"] h2 {font-size:clamp(26px,3.6vw,34px); line-height:1.12}
+  #sk-research[data-headers="sidebar"] .sk-etching {width:40%; flex:none; aspect-ratio:2}
+  #sk-research[data-headers="banner"] .sk-topic {min-height:17vw}
+  #sk-research[data-headers="banner"] .sk-topic h2 {font-size:clamp(27px,3.9vw,35px)}
+  #sk-research[data-headers="banner"] .sk-index {margin-bottom:9px;font-size:13px}
+  #sk-research[data-headers="banner"] .sk-list {padding:0}
+}
+@media (max-width:720px) {
+  #sk-research[data-headers="banner"] .sk-topic {min-height:0; padding:0; display:flex; flex-direction:column-reverse; align-items:stretch; margin-bottom:17px}
+  #sk-research[data-headers="banner"] .sk-etching {position:static; height:auto; width:100%; mask-image:none; -webkit-mask-image:none}
+  #sk-research[data-headers="banner"] .sk-topic h2 {padding:16px 15px 18px; font-size:clamp(23px,5.8vw,28px); width:auto; text-align:center}
+  #sk-research[data-headers="banner"] .sk-index {display:none}
+}
+@media (max-width:600px) {
+  #sk-research[data-headers="sidebar"] .sk-topic {display:block; margin-bottom:18px}
+  #sk-research[data-headers="sidebar"] .sk-etching {width:100%; margin-top:12px}
+  #sk-research[data-headers="sidebar"] section {padding:20px 0}
+  #sk-research[data-headers="sidebar"] h2 {font-size:25px}
+}
+/* Keep the eagle, globe, and ship together in the crop of the AFA divider. */
+#sk-research [id="pax-americana"] + .sk-etching img {object-position:center 61%}
+@media (min-width:1001px) {
+  #sk-research[data-headers="sidebar"] #pax-americana + .sk-etching {aspect-ratio:1.15}
+  #sk-research[data-headers="sidebar"] #pax-americana + .sk-etching img {object-position:center 34%}
+}
+@media (min-width:721px) {
+  #sk-research[data-headers="banner"] #pax-americana + .sk-etching {aspect-ratio:1.52}
+  #sk-research[data-headers="banner"] #pax-americana + .sk-etching img {object-position:center 50%}
 }
 @media (max-width:1000px) {
-  #sk-research section {display:block; padding:24px 0}
-  #sk-research h2 {font-size:26px; margin-bottom:19px}
+  #sk-research[data-headers="sidebar"] #pax-americana + .sk-etching {aspect-ratio:1.52}
+}
+@media (max-width:720px) {
+  #sk-research[data-headers="banner"] #pax-americana + .sk-etching {aspect-ratio:1.52}
 }
 @media (max-width:650px) {
   #sk-research {padding:22px 20px 32px}
   #sk-research h1 {margin-bottom:16px}
-  #sk-research h2 {font-size:25px; margin-bottom:15px}
   #sk-research h3 {display:block; font-size:20px; text-wrap:pretty}
   #sk-research summary {padding-right:74px}
   #sk-research .sk-toggle {display:flex; width:fit-content; margin-top:5px; min-height:26px}
