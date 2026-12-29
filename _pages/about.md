@@ -25,7 +25,7 @@ redirect_from:
       </div>
     </div>
     <div class="sk-bio">
-      <p class="sk-lead">I study how US military hegemony shapes puzzling phenomena in global financial markets.</p>
+      <p class="sk-lead">I study how US military hegemony shapes puzzling phenomena in international macro-finance.</p>
       <div class="sk-columns">
         <div>
           <h2>Research interests</h2>
@@ -51,7 +51,10 @@ redirect_from:
     </div>
   </div>
   <section class="sk-papers" aria-labelledby="sk-selected">
-    <h2 id="sk-selected">Selected working papers</h2>
+    <div class="sk-selected-heading">
+      <h2 id="sk-selected">Selected working papers</h2>
+      <img class="sk-selected-art" src="{{ site.baseurl }}/assets/research/selected-working-papers.webp" alt="" width="887" height="887" decoding="async">
+    </div>
     <div>
       <article>
         <div class="sk-reader">
@@ -264,5 +267,28 @@ html[data-theme="dark"] #sk-home {
   #sk-home .sk-papers {margin-top:27px; padding-top:22px}
   #sk-home .sk-papers h2 {font-size:26px}
   #sk-home h3 {font-size:21px}
+}
+
+/* Keep the illustration with the section heading while readers browse the papers. */
+#sk-home .sk-selected-heading {min-width:0}
+#sk-home .sk-selected-art {
+  display:block; width:100%; height:auto; max-width:322px;
+  margin:18px auto 0; padding:0; border:0; border-radius:0; box-shadow:none;
+}
+#sk-home .sk-lead {hyphens:none}
+@media (min-width:881px) and (min-height:560px) {
+  #sk-home .sk-selected-heading {position:sticky; top:90px}
+}
+@media (min-width:601px) and (max-width:880px) {
+  #sk-home .sk-selected-heading {
+    display:flex; align-items:center; justify-content:space-between; gap:24px; margin-bottom:22px;
+  }
+  #sk-home .sk-selected-heading h2 {margin:0}
+  #sk-home .sk-selected-art {width:28%; max-width:182px; margin:0}
+}
+@media (max-width:600px) {
+  #sk-home .sk-selected-heading {margin-bottom:22px}
+  #sk-home .sk-selected-heading h2 {margin:0 0 14px; text-align:center}
+  #sk-home .sk-selected-art {width:100%; max-width:280px; margin:0 auto}
 }
 </style>
